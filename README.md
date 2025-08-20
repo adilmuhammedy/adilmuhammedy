@@ -14,7 +14,6 @@
   - 🌍 **GuideConnect** (React Native + Supabase) – connecting tourists with local guides.  
   - 📦 **Icebay** – stock management platform with NestJS + PostgreSQL.  
   - 🥫 Exploring a **homemade spreads startup** with unique flavors.  
-- 🌱 I’m currently deep-diving into **Data Science, ML/DL models, and Quantum Computing**.  
 - 📫 Reach me at: **adilmuhammedy@gmail.com**  
 
 ---
