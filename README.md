@@ -17,7 +17,6 @@ I'm a Software Engineer passionate about building scalable web applications, bac
 - 🤖 Exploring **AI Agents, Retrieval-Augmented Generation (RAG), and LLM-powered workflow automation**.
 - ⚙️ Experienced in full-stack development using **Node.js, TypeScript, NestJS, React, Next.js, and PostgreSQL**.
 - ☁️ Interested in cloud architecture, distributed systems, system design, and scalable application development.
-- 🚀 Building **Bulkase** – an automotive group-buying platform designed to make car purchasing more affordable through collective buying.
 - 📫 Reach me at: **adilmuhammedy@gmail.com**
 
 ---
@@ -39,27 +38,6 @@ I'm a Software Engineer passionate about building scalable web applications, bac
 - Contributed to backend modularization, role-based access control (RBAC), and application deployment workflows.
 - Worked on APK management, validation, and integration with mobile application security scanning workflows.
 
----
-
-### 🚀 Projects & Ventures
-
-**📦 Bulkase – Automotive Group Buying Platform**
-
-- Building a platform that enables customers to collectively purchase vehicles at competitive prices.
-- Focused on group formation, pricing mechanisms, customer experience, and dealer partnerships.
-- Exploring scalable full-stack architecture and cloud infrastructure.
-
-**📊 IceBay – Inventory Management Platform**
-
-- Inventory and stock management application.
-- Built around NestJS, PostgreSQL, and modern web technologies.
-
-**🌦️ Weather API Integration Service**
-
-- Developed a weather API wrapper integrating OpenWeather and AccuWeather.
-- Implemented provider failover mechanisms for improved service reliability.
-
----
 
 ### 🛠️ Tech Stack
 
